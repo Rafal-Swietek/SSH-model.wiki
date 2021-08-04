@@ -1,0 +1,1 @@
+https://github.com/ng-bootstrap/ng-bootstrap.wiki.git
